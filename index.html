@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image Text Editor</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-container">
+    <div class="controls">
+      <h3>Edit Selected Text</h3>
+      <div class="control-group">
+        <label for="font-family">Font:</label>
+        <select id="font-family">
+          <option value="'Poppins', sans-serif">Poppins</option>
+          <option value="'Pacifico', cursive">Pacifico</option>
+          <option value="'Lobster', cursive">Lobster</option>
+          <option value="'Shadows Into Light', cursive">Shadows Into Light</option>
+          <option value="'Georgia', serif">Georgia</option>
+          <option value="'Courier New', monospace">Courier New</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="font-size">Font Size:</label>
+        <input type="number" id="font-size" value="24" min="8" max="100">
+      </div>
+      <div class="control-group">
+        <label for="font-color">Color:</label>
+        <input type="color" id="font-color" value="#ffffff">
+      </div>
+      <button id="add-text-btn">Add New Text</button>
+    </div>
+
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/image1.jpeg" alt="Portrait Image 1">
+          <div class="text-box" contenteditable="true">Edit this text</div>
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image2.jpeg" alt="Portrait Image 2">
+          <div class="text-box" contenteditable="true">Drag me around!</div>
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image3.jpeg" alt="Portrait Image 3">
+          <div class="text-box" contenteditable="true">Customize me!</div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
